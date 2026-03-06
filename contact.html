@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Appzwork Software Services Pvt. Ltd.</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span><i class="fas fa-clock"></i> Mon – Fri: 9:00 AM – 6:00 PM</span>
+    <span><i class="fas fa-phone"></i> 040-24622825</span>
+    <span><i class="fas fa-envelope"></i> info@appzwork.com</span>
+  </div>
+</div>
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo-img"><img src="logo.jpg" alt="Appzwork Software Services Pvt Ltd" /></a>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="dropdown">
+        <a href="services.html">Services <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown-menu">
+          <li><a href="services.html#web">Web Development</a></li>
+          <li><a href="services.html#mobile">Mobile App Development</a></li>
+          <li><a href="services.html#cloud">Cloud Services</a></li>
+          <li><a href="services.html#integration">API & Integration</a></li>
+        </ul>
+      </li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you — let's talk about your project</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>›</span> Contact</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="section-tag">Get In Touch</p>
+        <h2>Let's Start a Conversation</h2>
+        <p>Whether you have a project in mind, a question about our services, or just want to know more about how we work — we're here and happy to help.</p>
+
+        <div class="contact-detail">
+          <div class="icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email Address</h4>
+            <p>info@appzwork.com</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <h4>Phone Number</h4>
+            <p>040-24622825</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Office Address</h4>
+            <p>Empire Square Building, Jubilee Hills Check Post,<br/>Jubilee Hills, Hyderabad,<br/>Telangana – 500033, India</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Monday – Friday: 9:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon"><i class="fas fa-id-card"></i></div>
+          <div>
+            <h4>CIN</h4>
+            <p>U72502TG2015PTC102500</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon"><i class="fab fa-linkedin"></i></div>
+          <div>
+            <h4>LinkedIn</h4>
+            <a href="https://www.linkedin.com/company/appzwork-software-services-private-limited/" target="_blank" style="color:var(--primary);font-weight:600;font-size:0.9rem;">Follow us on LinkedIn</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="contact-form">
+        <p class="section-tag">Send a Message</p>
+        <h3 style="font-family:var(--font-head);font-size:1.5rem;color:var(--dark);font-weight:800;margin-bottom:28px">Tell Us About Your Project</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" placeholder="Your full name"/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="your@email.com"/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 00000 00000"/>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service">
+              <option value="">Select a service</option>
+              <option>Web Development</option>
+              <option>Mobile App Development</option>
+              <option>Cloud Services</option>
+              <option>API & Integration</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject *</label>
+          <input type="text" id="subject" placeholder="Brief subject of your message"/>
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" placeholder="Tell us more about your project or inquiry..."></textarea>
+        </div>
+        <button class="btn btn-primary" onclick="submitForm()" style="width:100%;justify-content:center;font-size:1rem;">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i> Thank you! Your message has been sent. We'll get back to you soon.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section style="height:380px;width:100%;display:block;border-top:1px solid var(--border)">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.6!2d78.4072!3d17.4247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x62c08090f13635de!2sAppzwork%20Software%20Services!5e0!3m2!1sen!2sin!4v1"
+    width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+<!-- JOIN OUR TEAM -->
+<section class="section careers-section">
+  <div class="container">
+    <div class="careers-grid">
+      <div class="careers-text">
+        <p class="section-tag">We're Hiring</p>
+        <h2>Join Our Team</h2>
+        <p>Are you passionate about technology and innovation? Appzwork Software Services Pvt. Ltd. is always looking for talented individuals to join our growing team. We offer exciting opportunities across various departments in IT and software development.</p>
+        <p>We believe in nurturing talent, encouraging growth, and building a culture where every team member thrives alongside the company.</p>
+        <div class="careers-roles">
+          <div class="role-tag"><i class="fas fa-globe"></i> Web Development</div>
+          <div class="role-tag"><i class="fas fa-mobile-alt"></i> Mobile App Development</div>
+          <div class="role-tag"><i class="fas fa-cloud"></i> Cloud Engineering</div>
+          <div class="role-tag"><i class="fas fa-plug"></i> API & Integration</div>
+          <div class="role-tag"><i class="fas fa-paint-brush"></i> UI / UX Design</div>
+          <div class="role-tag"><i class="fas fa-chart-bar"></i> Business Analysis</div>
+          <div class="role-tag"><i class="fas fa-shield-alt"></i> QA & Testing</div>
+          <div class="role-tag"><i class="fas fa-database"></i> Database & DevOps</div>
+        </div>
+      </div>
+      <div class="careers-contact">
+        <div class="careers-card">
+          <div class="careers-icon"><i class="fas fa-users"></i></div>
+          <h3>HR Department</h3>
+          <p>Interested in joining us? Reach out to our HR team directly. We'd love to hear from you!</p>
+          <div class="hr-detail">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <span>Send Your Resume To</span>
+              <a href="mailto:hr@appzwork.com">hr@appzwork.com</a>
+            </div>
+          </div>
+          <div class="hr-detail">
+            <i class="fas fa-clock"></i>
+            <div>
+              <span>HR Working Hours</span>
+              <strong>Mon – Fri: 9:00 AM – 6:00 PM</strong>
+            </div>
+          </div>
+          <div class="hr-detail">
+            <i class="fas fa-file-alt"></i>
+            <div>
+              <span>What to Include</span>
+              <strong>Updated CV + Cover Letter</strong>
+            </div>
+          </div>
+          <a href="mailto:hr@appzwork.com" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;">
+            <i class="fas fa-paper-plane"></i> Email HR Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo-img logo-img-footer"><img src="logo.jpg" alt="Appzwork Software Services Pvt Ltd" /></a>
+      <p>Appzwork Software Services Pvt. Ltd. — delivering holistic IT solutions since 2015.<br/>Empire Square Building, Jubilee Hills, Hyderabad – 500033, Telangana, India.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#web">Web Development</a></li>
+        <li><a href="services.html#mobile">Mobile App Development</a></li>
+        <li><a href="services.html#cloud">Cloud Services</a></li>
+        <li><a href="services.html#integration">API & Integration</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p><i class="fas fa-envelope"></i> info@appzwork.com</p>
+      <p><i class="fas fa-phone"></i> 040-24622825</p>
+      <p><i class="fas fa-clock"></i> Mon–Fri: 9AM–6PM</p>
+      <div class="social-links"><a href="https://www.linkedin.com/company/appzwork-software-services-private-limited/" target="_blank"><i class="fab fa-linkedin"></i></a></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2024 Appzwork Software Services Pvt. Ltd. All Rights Reserved.</p></div>
+</footer>
+<script src="main.js"></script>
+<script>
+function submitForm() {
+  const name = document.getElementById('name').value;
+  const email = document.getElementById('email').value;
+  const message = document.getElementById('message').value;
+  if (!name || !email || !message) {
+    alert('Please fill in all required fields.');
+    return;
+  }
+  document.getElementById('formSuccess').style.display = 'block';
+  ['name','email','phone','service','subject','message'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+  setTimeout(() => { document.getElementById('formSuccess').style.display = 'none'; }, 6000);
+}
+</script>
+</body>
+</html>
